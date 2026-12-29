@@ -185,8 +185,6 @@ noncomputable section
 namespace UniformisedCompactification
 namespace CoverTraceComparison
 set_option linter.unusedSectionVars false
-set_option profiler true
-set_option profiler.threshold 3000
 open UniformisedCohomology UniformisedCohomology.BarComplexPushforward UniformisedCohomology.FiniteFibreCoverPushForward UniformisedCohomology.BarTraceCompatibility UniformisedCohomology.BarComplexPullback UniformisedCohomology.PullbackOnChains UniformisedCohomology.BarChainComplex UniformisedCohomology.BarSheafExactness
 
 variable {T T' : Type} [TopologicalSpace T] [CHaus T] [TopologicalSpace T'] [CHaus T'] {Λ : Type} [CommRing Λ]

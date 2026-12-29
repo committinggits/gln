@@ -113,5 +113,5 @@
   ],
   "name": "gln",
   "lakeDir": ".lake",
-  "fixedToolchain": false
+  "fixedToolchain": true
 }

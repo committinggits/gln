@@ -1,0 +1,28 @@
+# Lake & Lean 4 build outputs
+/.lake/
+/build/
+*.olean
+*.olean.server
+*.olean.private
+*.ilean
+*.ir
+*.c
+*.o
+*.trace
+*.hash
+lake-packages/
+
+# Verification exports & logs
+Results-*.ndjson
+Results-*.ndjson.zst
+*.log
+
+# Python / tests / editors / OS
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store
+Thumbs.db
+*~
+*.swp

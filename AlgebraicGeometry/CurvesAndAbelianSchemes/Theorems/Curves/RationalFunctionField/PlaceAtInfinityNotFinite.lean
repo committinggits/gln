@@ -10,4 +10,3 @@ import AlgebraicGeometry.CurvesAndAbelianSchemes.Definitions.AlgebraicCurve.RatF
 
 open AlgebraicCurve AlgebraicCurve.RationalFunctionField
 theorem FermatLemmas.Dup.AlgebraicCurve.RationalFunctionField.placeInfty_ne_ofHeightOneSpectrum (K : Type*) [Field K] [DecidableEq (RatFunc K)] (w : IsDedekindDomain.HeightOneSpectrum (Polynomial K)) : placeInfty K ≠ Place.ofHeightOneSpectrum w := by p2m_exact_reverting @_root_.FermatProofs.S_AlgebraicCurve_RationalFunctionField_placeInfty_ne_ofHeightOneSpectrum.solution
-#p2m_type_eq_warn FermatLemmas.Dup.AlgebraicCurve.RationalFunctionField.placeInfty_ne_ofHeightOneSpectrum AlgebraicCurve.RationalFunctionField.placeInfty_ne_ofHeightOneSpectrum

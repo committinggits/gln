@@ -2,9 +2,6 @@ import Functoriality.SmallRank.PadicHodgeTheory.AinfModules.RamifiedTowerTraces
 import Functoriality.SmallRank.Statements.UnitaryShimura.WeilCohomology
 import Functoriality.SmallRank.PadicHodgeTheory.AinfModules.Statement
 section
-#print PeriodModulesAndTowers.σM
-end
-section
 
 open scoped TensorProduct Matrix
 open PadicHodge PadicHodge.W PadicHodge.Z PadicHodge.G BreuilKisin Ideal Matrix

@@ -719,7 +719,6 @@ def StZ : Prop := ∀ (A : SmallScheme₂ → Type 1) [∀ X, Category.{1} (A X)
       (p.P f).map (CochainComplex.ιMapBifunctor K L (T Y) a b n h) ≫ (c.μ f K L).hom.f n =
       (t.μ f (K.X a) (L.X b)).hom ≫ CochainComplex.ιMapBifunctor (((psG p).P f).obj K) (((psG p).P f).obj L) (T X) a b n h) ∧
     Nonempty (TensorShiftSystem (complexPullbackCommShift p) c)
-set_option profiler true in
 theorem bridge (H : StZ) (Λ : Type) [Field Λ] : GenericComplexTensorSystem Λ := by
   intro T _ _ _ t
   haveI : ∀ {X Y : SmallScheme₂} (f : X ⟶ Y), ((psS Λ).P f).Additive := fun f => inferInstanceAs (pb Λ f).Additive

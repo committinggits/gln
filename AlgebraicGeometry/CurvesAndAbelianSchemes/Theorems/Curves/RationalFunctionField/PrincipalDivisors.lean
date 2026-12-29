@@ -76,7 +76,6 @@ open AlgebraicCurve
 theorem FermatLemmas.Dup.AlgebraicCurve.Place.isEquiv_adicValuation_ofHeightOneSpectrum {K F : Type*} [Field K] [Field F] [Algebra K F] {R : Type*} [CommRing R] [IsDedekindDomain R] [Algebra R F] [IsFractionRing R F]
     [Algebra K R] [IsScalarTower K R F] (w : IsDedekindDomain.HeightOneSpectrum R) :
     (w.valuation F).IsEquiv (Place.ofHeightOneSpectrum (K := K) w).adicValuation := by p2m_exact_reverting @_root_.FermatProofs.S_AlgebraicCurve_Place_isEquiv_adicValuation_ofHeightOneSpectrum.solution
-#p2m_type_eq_warn FermatLemmas.Dup.AlgebraicCurve.Place.isEquiv_adicValuation_ofHeightOneSpectrum AlgebraicCurve.Place.isEquiv_adicValuation_ofHeightOneSpectrum
 end
 section
 namespace FermatProofs.S_AlgebraicCurve_RationalFunctionField_deg_ofHeightOneSpectrum
@@ -209,7 +208,6 @@ attribute [-instance] AlgebraicCurve.Place.instIsRankOneDiscreteWithZeroMultipli
 attribute [-simp] AlgebraicCurve.Place.congrEquiv_symm_apply AlgebraicCurve.RationalFunctionField.heightOneSpectrumOfIrreducible_asIdeal AlgebraicCurve.Place.congrRingEquiv_toValuationSubring AlgebraicCurve.Place.congrEquiv_apply AlgebraicCurve.Place.coe_comapSymmRingEquiv_apply AlgebraicCurve.RationalFunctionField.deg_placeOfPoint
 open AlgebraicCurve
 theorem FermatLemmas.Dup.AlgebraicCurve.RationalFunctionField.deg_ofHeightOneSpectrum (K : Type*) [Field K] {w : IsDedekindDomain.HeightOneSpectrum (Polynomial K)} {p : Polynomial K} (hw : w.asIdeal = Ideal.span {p}) : (Place.ofHeightOneSpectrum (K := K) (F := RatFunc K) w).deg = p.natDegree := by p2m_exact_reverting @_root_.FermatProofs.S_AlgebraicCurve_RationalFunctionField_deg_ofHeightOneSpectrum.solution
-#p2m_type_eq_warn FermatLemmas.Dup.AlgebraicCurve.RationalFunctionField.deg_ofHeightOneSpectrum AlgebraicCurve.RationalFunctionField.deg_ofHeightOneSpectrum
 end
 section
 
@@ -217,7 +215,6 @@ open AlgebraicCurve
 theorem FermatLemmas.Dup.AlgebraicCurve.Place.ord_ofHeightOneSpectrum_ne_zero_iff {K F : Type*} [Field K] [Field F] [Algebra K F] {R : Type*} [CommRing R] [IsDedekindDomain R] [Algebra R F] [IsFractionRing R F]
     [Algebra K R] [IsScalarTower K R F] (w : IsDedekindDomain.HeightOneSpectrum R) {q : R} (hq : q ≠ 0) :
     (Place.ofHeightOneSpectrum (K := K) (F := F) w).ord (algebraMap R F q) ≠ 0 ↔ q ∈ w.asIdeal := by p2m_exact_reverting @_root_.FermatProofs.S_AlgebraicCurve_Place_ord_ofHeightOneSpectrum_ne_zero_iff.solution
-#p2m_type_eq_warn FermatLemmas.Dup.AlgebraicCurve.Place.ord_ofHeightOneSpectrum_ne_zero_iff AlgebraicCurve.Place.ord_ofHeightOneSpectrum_ne_zero_iff
 end
 section
 namespace FermatProofs.S_AlgebraicCurve_RationalFunctionField_degree_eq_zero_of_forall_eq_ord_algebraMap

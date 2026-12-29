@@ -1,4 +1,6 @@
 name = "gln"
+version = "0.1.0"
+fixedToolchain = true
 defaultTargets = ["Top", "Top2", "Top3", "Top4", "Top5", "Top6", "Top7", "Top8"]
 weakLeanArgs = ["-j4"]
 
@@ -505,7 +507,6 @@ globs = [
   "ForMathlib.LinearAlgebra.UnitaryFactors.Gram",
   "ForMathlib.LogDerivLemmas",
   "ForMathlib.MatrixLemmas",
-  "ForMathlib.Preliminaries",
   "ForMathlib.SumInjOnLemmas",
   "ForMathlib.Topology.SolomonTits.Defs",
   "ForMathlib.WithTopLemmas",
@@ -1271,3 +1272,9 @@ name = "Top8"
 roots = []
 globs = ["Results.All"]
 leanOptions = [{name = "autoImplicit", value = false}, {name = "maxSynthPendingDepth", value = 3}]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+globs = ["Challenge"]
+leanOptions = [{name = "autoImplicit", value = false}, {name = "linter.all", value = false}, {name = "maxHeartbeats", value = 4000000}, {name = "maxSynthPendingDepth", value = 3}, {name = "synthInstance.maxHeartbeats", value = 400000}]

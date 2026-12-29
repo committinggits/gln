@@ -613,8 +613,6 @@ noncomputable section
 namespace UniformisedCompactification
 namespace CoverTraceComparison
 set_option linter.unusedSectionVars false
-set_option profiler true
-set_option profiler.threshold 3000
 open UniformisedCohomology UniformisedCohomology.BarComplexPushforward UniformisedCohomology.FiniteFibreCoverPushForward UniformisedCohomology.BarTraceCompatibility UniformisedCohomology.BarComplexPullback UniformisedCohomology.PullbackOnChains UniformisedCohomology.BarComplexFibres UniformisedCohomology.OpenPartExtension UniformisedCohomology.BarChainComplex UniformisedCohomology.BarCohomologyComparison UniformisedCohomology.FibreMapContinuity
 
 variable {Λ : Type} [CommRing Λ] {G D : Type} [Group G] [TopologicalSpace D] [MulAction G D] {n : ℕ}

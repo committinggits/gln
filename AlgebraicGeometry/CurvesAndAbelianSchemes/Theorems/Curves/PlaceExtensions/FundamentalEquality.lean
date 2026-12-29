@@ -18,14 +18,12 @@ section
 open AlgebraicCurve
 theorem FermatLemmas.Dup.AlgebraicCurve.Place.exists_ord_pos {K F : Type*} [Field K] [Field F] [Algebra K F] (v : Place K F) :
     ∃ f : F, f ≠ 0 ∧ 0 < v.ord f := by p2m_exact_reverting @_root_.FermatProofs.S_AlgebraicCurve_Place_exists_ord_pos.solution
-#p2m_type_eq_warn FermatLemmas.Dup.AlgebraicCurve.Place.exists_ord_pos AlgebraicCurve.Place.exists_ord_pos
 end
 section
 
 open AlgebraicCurve
 theorem FermatLemmas.Dup.AlgebraicCurve.Place.ord_eq_zero_iff_adicValuation_eq_one {K F : Type*} [Field K] [Field F] [Algebra K F] (v : Place K F) {f : F} (hf : f ≠ 0) :
     v.ord f = 0 ↔ v.adicValuation f = 1 := by p2m_exact_reverting @_root_.FermatProofs.S_AlgebraicCurve_Place_ord_eq_zero_iff_adicValuation_eq_one.solution
-#p2m_type_eq_warn FermatLemmas.Dup.AlgebraicCurve.Place.ord_eq_zero_iff_adicValuation_eq_one AlgebraicCurve.Place.ord_eq_zero_iff_adicValuation_eq_one
 end
 section
 namespace FermatProofs.S_AlgebraicCurve_Place_sum_ramificationIndex_mul_inertiaDeg

@@ -84,8 +84,6 @@ theorem matRes {A A' Δ Δ' D D' : Type} [CommRing A] [CommRing A'] [Monoid Δ] 
   refine ⟨this.smul, fun δ v k => (this.act δ v k).trans ?_, this.fil⟩
   rw [show e'.toMonoidHom ((e'.symm.toMonoidHom.comp (θ.comp e.toMonoidHom)) δ) = θ (e δ) from e'.apply_symm_apply _, hm]
   rfl
-set_option profiler true in
-set_option profiler.threshold 1500 in
 set_option maxHeartbeats 1600000 in
 theorem asm (hLaw : T.TwLaw) (hBc : LevelwiseBaseChange.BaseChangeLevelwiseMaps) (hO : T.TwOf) (hLes : T.TowerLongExactSequence) (hBr : T.BrF) (hG : T.GeneralLinearCohomologyBounds) (hK : LimitIsTowerLimit) (hT : TransportAlongGroupIso)
     (hGr : ComparedGroupsIsomorphic) (hCl : ClassicalSpaceCommutesBaseChange) (hR : PowerSeriesFreeExtension) : ReciprocityAssembly.A.ConcretePointBaseChange := by

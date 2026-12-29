@@ -51,5 +51,3 @@ theorem l0_main : GenusZeroLocalTheoremSplit p := (l0_parts p).genusZeroLocalThe
 
 end AbsoluteGrothendieck.L0
 
-#print AbsoluteGrothendieck.L0.GenusZeroLocalTheoremSplit
-#print AbsoluteGrothendieck.L0.IsLine1
