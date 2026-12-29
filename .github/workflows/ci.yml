@@ -1,0 +1,39 @@
+name: Static Integrity Audit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ripgrep
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ripgrep
+
+      - name: Validate Python syntax and JSON configs
+        run: |
+          python3 -m py_compile scripts/audit_repo.py tests/test_audit_repo.py
+          python3 -m json.tool comparator.json > /dev/null
+          python3 -m json.tool lake-manifest.json > /dev/null
+
+      - name: Run auditor regression tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Run full repository static integrity audit
+        run: python3 scripts/audit_repo.py --repo .
